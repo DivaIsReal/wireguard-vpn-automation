@@ -1,0 +1,20 @@
+# Private keys — JANGAN PERNAH di-push!
+*.key
+*.pem
+*.p12
+
+# WireGuard config asli (pakai .example sebagai template)
+wg0.conf
+
+# Environment variables
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
